@@ -1,6 +1,10 @@
-# Código Normativo — Animals City
+<div align="center">
+
+<img src="docs/banner.png" alt="Código Normativo — Animals City" width="100%">
 
 Sitio Astro que reorganiza la normativa de [Animals City RP](https://sites.google.com/view/normativaanimalscity/inicio/) en ocho expedientes navegables, con una guía rápida por rol (civil, banda, policía, EMS) y buscador dentro de cada página.
+
+</div>
 
 ## Estructura
 
